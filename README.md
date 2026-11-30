@@ -1,0 +1,29 @@
+# Quartz OS
+
+Quartz is a Linux-based OS built around a stable native userspace. Its
+compatibility goal is to keep applications built against published and
+tested interfaces running for ten years. The desktop, libc, init, and system
+services ship in an atomic base. Applications can ship as AppImage-style
+`.gem` files with their own Lisp configuration.
+
+The reference system boots into Weston and has a verified A/B boot and
+rollback workflow on Btrfs. The next implementation milestone is to run
+the same native executable across two releases with different service
+implementations.
+
+| Repository | Role | Status |
+| --- | --- | --- |
+| [quartz-system](https://github.com/quartz-os-org/quartz-system) | Reference OS source, image definitions, and Scheme build entry point | Reference VM |
+| [quartz-deploy](https://github.com/quartz-os-org/quartz-deploy) | Base release staging, trial boots, and rollback | VM prototype |
+| [quartz-contract](https://github.com/quartz-os-org/quartz-contract) | Public C ABI, specifications, and conformance tests | Planned |
+| [quartz-core](https://github.com/quartz-os-org/quartz-core) | Native userspace services and adapters | Planned |
+| [quartz-security](https://github.com/quartz-os-org/quartz-security) | Launch confinement, permission grants, and access brokering | Planned |
+| [gem](https://github.com/quartz-os-org/gem) | Bundle format, Lisp application metadata, and installation | Planned |
+| [quartz-cli](https://github.com/quartz-os-org/quartz-cli) | Scheme shell and system command entry points | Planned |
+
+Start with the build instructions in `quartz-system` and the Btrfs VM guide
+in `quartz-deploy`. The release pipeline will produce an installable ISO
+from the reference system source. The source repositories are independent
+so the release pipeline can pin the exact component revisions it builds.
+
+[An Open Letter on Linux Compatibility](https://parallel-minds0.github.io/An-Open-Letter-on-Linux-Compatibility/)
