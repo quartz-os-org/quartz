@@ -20,6 +20,7 @@ implementations.
 | [mica](https://github.com/quartz-os-org/quartz-libc) | Native C library, runtime, and headers | Design |
 | [libquartz](https://github.com/quartz-os-org/libquartz) | App-facing C library for OS services | Design |
 | [quartz-core](https://github.com/quartz-os-org/quartz-core) | Native userspace services and adapters | Planned |
+| [garnet](https://github.com/quartz-os-org/garnet) | Linux init and process supervisor | Design |
 | [quartz-security](https://github.com/quartz-os-org/quartz-security) | Launch confinement, permission grants, and access brokering | Planned |
 | [gem](https://github.com/quartz-os-org/gem) | Bundle format, Lisp application metadata, and installation | Planned |
 | [quartz-cli](https://github.com/quartz-os-org/quartz-cli) | Scheme shell and system command entry points | Planned |
