@@ -7,16 +7,16 @@ services ship in an atomic base. Applications can ship as AppImage-style
 `.gem` files with their own Lisp configuration.
 
 The x86-64 reference VM has a GNOME preview and a verified A/B boot and
-rollback workflow on Btrfs. Weston remains available for development. The
-next application milestone is to run
-the same native executable across two releases with different service
-implementations.
+rollback workflow on Btrfs. Weston remains available for development.
+The first native ABI milestone runs the same archived executable across
+two garnet-based releases. It exercises service supervision through
+libquartz and quartz-core.
 
 | Repository | Role | Status |
 | --- | --- | --- |
 | [quartz-system](https://github.com/quartz-os-org/quartz-system) | Reference OS source, image definitions, and Scheme build entry point | Reference VM |
 | [quartz-deploy](https://github.com/quartz-os-org/quartz-deploy) | Base release staging, trial boots, and rollback | VM prototype |
-| [quartz-contract](https://github.com/quartz-os-org/quartz-contract) | Public C ABI, specifications, and conformance tests | Planned |
+| [quartz-contract](https://github.com/quartz-os-org/quartz-contract) | Published ABI specifications and conformance tests | Planned |
 | [mica](https://github.com/quartz-os-org/quartz-libc) | Native C library, runtime, and headers | Design |
 | [libquartz](https://github.com/quartz-os-org/libquartz) | App-facing C library for OS services | Design |
 | [quartz-core](https://github.com/quartz-os-org/quartz-core) | System policy, native services, and provider adapters | Design |
@@ -24,15 +24,21 @@ implementations.
 | [corundum](https://github.com/quartz-os-org/quartz-security) | Launch confinement, permission grants, and access brokering | Design |
 | [gem](https://github.com/quartz-os-org/gem) | Bundle format, Lisp application metadata, and installation | Planned |
 | [quartz-cli](https://github.com/quartz-os-org/quartz-cli) | Scheme shell and system command entry points | Planned |
+| [agate](https://github.com/quartz-os-org/agate) | Native core utilities in one package | Design |
 | [gnome-shell](https://github.com/quartz-os-org/gnome-shell) | Reference desktop shell | Upstream fork |
 | [mutter](https://github.com/quartz-os-org/mutter) | Reference desktop compositor | Upstream fork |
 
-Start with the build instructions in `quartz-system` and the Btrfs VM guide
-in `quartz-deploy`. The reference system README records the existing image
-inputs for the future bootable ISO. The source repositories are independent
-so the release pipeline can pin the exact component revisions it builds.
-Each new quartz component gets its own Git repository. The reference
-system assembles the components into an image.
+The installable subsystem projects are
+[Wine](https://github.com/quartz-os-org/wine-subsystem),
+[Proton](https://github.com/quartz-os-org/proton-subsystem),
+[Waydroid](https://github.com/quartz-os-org/waydroid-subsystem), and
+[Bash](https://github.com/quartz-os-org/bash-subsystem). Each owns its
+quartz integration. The system manager installs subsystem releases and
+registers them for launch. Images may ship selected versions preinstalled.
+
+Start with the build instructions in `quartz-system` and the Btrfs VM
+guide in `quartz-deploy`. Each component lives in its own repository.
+The reference system assembles pinned component revisions into an image.
 
 Keep `main` on the desktop forks in sync with upstream using GitHub's
 **Sync fork** action. Put quartz changes on separate branches and pin a
