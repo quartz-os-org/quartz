@@ -18,6 +18,7 @@ implementations.
 | [quartz-deploy](https://github.com/quartz-os-org/quartz-deploy) | Base release staging, trial boots, and rollback | VM prototype |
 | [quartz-contract](https://github.com/quartz-os-org/quartz-contract) | Public C ABI, specifications, and conformance tests | Planned |
 | [mica](https://github.com/quartz-os-org/quartz-libc) | Native C library, runtime, and headers | Design |
+| [libquartz](https://github.com/quartz-os-org/libquartz) | App-facing C library for OS services | Design |
 | [quartz-core](https://github.com/quartz-os-org/quartz-core) | Native userspace services and adapters | Planned |
 | [quartz-security](https://github.com/quartz-os-org/quartz-security) | Launch confinement, permission grants, and access brokering | Planned |
 | [gem](https://github.com/quartz-os-org/gem) | Bundle format, Lisp application metadata, and installation | Planned |
