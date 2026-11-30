@@ -19,9 +19,9 @@ implementations.
 | [quartz-contract](https://github.com/quartz-os-org/quartz-contract) | Public C ABI, specifications, and conformance tests | Planned |
 | [mica](https://github.com/quartz-os-org/quartz-libc) | Native C library, runtime, and headers | Design |
 | [libquartz](https://github.com/quartz-os-org/libquartz) | App-facing C library for OS services | Design |
-| [quartz-core](https://github.com/quartz-os-org/quartz-core) | Native userspace services and adapters | Planned |
+| [quartz-core](https://github.com/quartz-os-org/quartz-core) | System policy, native services, and provider adapters | Design |
 | [garnet](https://github.com/quartz-os-org/garnet) | Linux init and process supervisor | Design |
-| [quartz-security](https://github.com/quartz-os-org/quartz-security) | Launch confinement, permission grants, and access brokering | Planned |
+| [corundum](https://github.com/quartz-os-org/quartz-security) | Launch confinement, permission grants, and access brokering | Design |
 | [gem](https://github.com/quartz-os-org/gem) | Bundle format, Lisp application metadata, and installation | Planned |
 | [quartz-cli](https://github.com/quartz-os-org/quartz-cli) | Scheme shell and system command entry points | Planned |
 | [gnome-shell](https://github.com/quartz-os-org/gnome-shell) | Reference desktop shell | Upstream fork |
