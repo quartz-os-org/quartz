@@ -22,8 +22,8 @@ implementations.
 | [quartz-cli](https://github.com/quartz-os-org/quartz-cli) | Scheme shell and system command entry points | Planned |
 
 Start with the build instructions in `quartz-system` and the Btrfs VM guide
-in `quartz-deploy`. The release pipeline will produce an installable ISO
-from the reference system source. The source repositories are independent
+in `quartz-deploy`. The reference system README records the existing image
+inputs for the future bootable ISO. The source repositories are independent
 so the release pipeline can pin the exact component revisions it builds.
 
 [An Open Letter on Linux Compatibility](https://parallel-minds0.github.io/An-Open-Letter-on-Linux-Compatibility/)
