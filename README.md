@@ -1,6 +1,6 @@
-# Quartz OS
+# quartz
 
-Quartz is a Linux-based OS built around a stable native userspace. Its
+The quartz operating system is built on Linux around a stable native userspace. Its
 compatibility goal is to keep applications built against published and
 tested interfaces running for ten years. The desktop, libc, init, and system
 services ship in an atomic base. Applications can ship as AppImage-style
@@ -16,6 +16,7 @@ implementations.
 | [quartz-system](https://github.com/quartz-os-org/quartz-system) | Reference OS source, image definitions, and Scheme build entry point | Reference VM |
 | [quartz-deploy](https://github.com/quartz-os-org/quartz-deploy) | Base release staging, trial boots, and rollback | VM prototype |
 | [quartz-contract](https://github.com/quartz-os-org/quartz-contract) | Public C ABI, specifications, and conformance tests | Planned |
+| [quartz-libc](https://github.com/quartz-os-org/quartz-libc) | Native C library, runtime, and headers | Design |
 | [quartz-core](https://github.com/quartz-os-org/quartz-core) | Native userspace services and adapters | Planned |
 | [quartz-security](https://github.com/quartz-os-org/quartz-security) | Launch confinement, permission grants, and access brokering | Planned |
 | [gem](https://github.com/quartz-os-org/gem) | Bundle format, Lisp application metadata, and installation | Planned |
@@ -25,5 +26,7 @@ Start with the build instructions in `quartz-system` and the Btrfs VM guide
 in `quartz-deploy`. The reference system README records the existing image
 inputs for the future bootable ISO. The source repositories are independent
 so the release pipeline can pin the exact component revisions it builds.
+Each new quartz component gets its own Git repository. The reference
+system assembles the components into an image.
 
 [An Open Letter on Linux Compatibility](https://parallel-minds0.github.io/An-Open-Letter-on-Linux-Compatibility/)
