@@ -18,11 +18,12 @@ libquartz and quartz-core.
 | [quartz-deploy](https://github.com/quartz-os-org/quartz-deploy) | Base release staging, trial boots, and rollback | VM prototype |
 | [quartz-contract](https://github.com/quartz-os-org/quartz-contract) | Published ABI specifications and conformance tests | Planned |
 | [mica](https://github.com/quartz-os-org/quartz-libc) | Native C library, runtime, and headers | Design |
-| [libquartz](https://github.com/quartz-os-org/libquartz) | App-facing C library for OS services | Design |
+| [libquartz](https://github.com/quartz-os-org/libquartz) | App-facing C library for OS services | Service, session, and gem registry APIs |
 | [quartz-core](https://github.com/quartz-os-org/quartz-core) | System policy, native services, and provider adapters | Design |
 | [garnet](https://github.com/quartz-os-org/garnet) | Linux init and process supervisor | Design |
 | [corundum](https://github.com/quartz-os-org/quartz-security) | Launch confinement, permission grants, and access brokering | Design |
-| [gem](https://github.com/quartz-os-org/gem) | Bundle format, Lisp application metadata, and installation | Planned |
+| [gem](https://github.com/quartz-os-org/gem) | Bundle format, Lisp application metadata, and installation | Local install and signed remote preview |
+| [vein](https://github.com/quartz-os-org/vein) | Read-only gem repository service | [Signed catalog](https://nightash.net/quartz/gems/index.json) |
 | [quartz-cli](https://github.com/quartz-os-org/quartz-cli) | Scheme shell and system command entry points | Planned |
 | [tinyscheme](https://github.com/quartz-os-org/tinyscheme) | Interpreter selected for the native quartz shell | Upstream mirror |
 | [agate](https://github.com/quartz-os-org/agate) | Native core utilities in one package | Design |
@@ -40,6 +41,10 @@ registers them for launch. Images may ship selected versions preinstalled.
 Start with the build instructions in `quartz-system` and the Btrfs VM
 guide in `quartz-deploy`. Each component lives in its own repository.
 The reference system assembles pinned component revisions into an image.
+
+The GNOME preview includes offline app provisioning. Console is available
+from vein and can be preloaded from the same bundle. The remaining core
+GNOME apps and the installable GNOME ISO are in development.
 
 Keep `main` on the desktop forks in sync with upstream using GitHub's
 **Sync fork** action. Put quartz changes on separate branches and pin a
