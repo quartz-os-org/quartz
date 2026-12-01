@@ -16,6 +16,7 @@ libquartz and quartz-core.
 | --- | --- | --- |
 | [quartz-system](https://github.com/quartz-os-org/quartz-system) | Reference OS source, image definitions, and Scheme build entry point | Reference VM |
 | [quartz-deploy](https://github.com/quartz-os-org/quartz-deploy) | Base release staging, trial boots, and rollback | VM prototype |
+| [slate](https://github.com/quartz-os-org/slate) | GTK installer and shared installation plan | Live VM preview |
 | [quartz-contract](https://github.com/quartz-os-org/quartz-contract) | Published ABI specifications and conformance tests | Planned |
 | [mica](https://github.com/quartz-os-org/quartz-libc) | Native C library, runtime, and headers | Design |
 | [libquartz](https://github.com/quartz-os-org/libquartz) | App-facing C library for OS services | Service, session, and gem registry APIs |
@@ -42,9 +43,11 @@ Start with the build instructions in `quartz-system` and the Btrfs VM
 guide in `quartz-deploy`. Each component lives in its own repository.
 The reference system assembles pinned component revisions into an image.
 
-The GNOME preview includes offline app provisioning. Console is available
-from vein and can be preloaded from the same bundle. The remaining core
-GNOME apps and the installable GNOME ISO are in development.
+The GNOME preview includes offline app provisioning. Console and Files are
+available from vein. The [GCC preview](https://github.com/quartz-os-org/gcc)
+is available as an optional gem. Slate opens from a gem in the live GNOME
+session. The physical disk installer, remaining core GNOME app gems, and
+installable GNOME ISO are in development.
 
 Keep `main` on the desktop forks in sync with upstream using GitHub's
 **Sync fork** action. Put quartz changes on separate branches and pin a
