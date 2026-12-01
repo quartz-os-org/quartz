@@ -24,6 +24,7 @@ libquartz and quartz-core.
 | [corundum](https://github.com/quartz-os-org/quartz-security) | Launch confinement, permission grants, and access brokering | Design |
 | [gem](https://github.com/quartz-os-org/gem) | Bundle format, Lisp application metadata, and installation | Planned |
 | [quartz-cli](https://github.com/quartz-os-org/quartz-cli) | Scheme shell and system command entry points | Planned |
+| [tinyscheme](https://github.com/quartz-os-org/tinyscheme) | Interpreter selected for the native quartz shell | Upstream mirror |
 | [agate](https://github.com/quartz-os-org/agate) | Native core utilities in one package | Design |
 | [gnome-shell](https://github.com/quartz-os-org/gnome-shell) | Reference desktop shell | Upstream fork |
 | [mutter](https://github.com/quartz-os-org/mutter) | Reference desktop compositor | Upstream fork |
