@@ -12,30 +12,30 @@ The first native ABI milestone runs the same archived executable across
 two garnet-based releases. It exercises service supervision through
 libquartz and quartz-core.
 
+## Base and system tools
+
+The quartz-owned base components and system tools live under
+[quartz-system](https://github.com/quartz-system).
+
 | Repository | Role | Status |
 | --- | --- | --- |
-| [quartz-system](https://github.com/quartz-os-org/quartz-system) | Reference OS source, image definitions, and Scheme build entry point | Reference VM |
-| [quartz-deploy](https://github.com/quartz-os-org/quartz-deploy) | Base release staging, trial boots, and rollback | VM prototype |
-| [slate](https://github.com/quartz-os-org/slate) | GTK installer and shared installation plan | Live VM preview |
-| [quartz-contract](https://github.com/quartz-os-org/quartz-contract) | Published ABI specifications and conformance tests | Planned |
-| [mica](https://github.com/quartz-os-org/quartz-libc) | Native C library, runtime, and headers | Design |
-| [libquartz](https://github.com/quartz-os-org/libquartz) | App-facing C library for OS services | Service, session, and gem registry APIs |
-| [quartz-core](https://github.com/quartz-os-org/quartz-core) | System policy, native services, and provider adapters | Design |
-| [garnet](https://github.com/quartz-os-org/garnet) | Linux init and process supervisor | Design |
-| [corundum](https://github.com/quartz-os-org/quartz-security) | Launch confinement, permission grants, and access brokering | Design |
-| [gem](https://github.com/quartz-os-org/gem) | Bundle format, Lisp application metadata, and installation | Local install and signed remote preview |
-| [vein](https://github.com/quartz-os-org/vein) | Read-only gem repository service | [Signed catalog](https://nightash.net/quartz/gems/index.json) |
-| [quartz-cli](https://github.com/quartz-os-org/quartz-cli) | Scheme shell and system command entry points | Planned |
-| [tinyscheme](https://github.com/quartz-os-org/tinyscheme) | Interpreter selected for the native quartz shell | Upstream mirror |
-| [agate](https://github.com/quartz-os-org/agate) | Native core utilities in one package | Design |
-| [gnome-shell](https://github.com/quartz-os-org/gnome-shell) | Reference desktop shell | Upstream fork |
-| [mutter](https://github.com/quartz-os-org/mutter) | Reference desktop compositor | Upstream fork |
+| [quartz-system](https://github.com/quartz-system/quartz-system) | Reference OS source, image definitions, and Scheme build entry point | Reference VM |
+| [quartz-deploy](https://github.com/quartz-system/quartz-deploy) | Base release staging, trial boots, and rollback | VM prototype |
+| [slate](https://github.com/quartz-system/slate) | GTK installer and shared installation plan | Live VM preview |
+| [quartz-contract](https://github.com/quartz-system/quartz-contract) | Published ABI specifications and conformance tests | Planned |
+| [mica](https://github.com/quartz-system/quartz-libc) | Native C library, runtime, and headers | Design |
+| [libquartz](https://github.com/quartz-system/libquartz) | App-facing C library for OS services | Service, session, and gem registry APIs |
+| [quartz-core](https://github.com/quartz-system/quartz-core) | System policy, native services, and provider adapters | Design |
+| [garnet](https://github.com/quartz-system/garnet) | Linux init and process supervisor | Design |
+| [corundum](https://github.com/quartz-system/quartz-security) | Launch confinement, permission grants, and access brokering | Design |
+| [quartz-cli](https://github.com/quartz-system/quartz-cli) | Scheme shell and system command entry points | Planned |
+| [agate](https://github.com/quartz-system/agate) | Native core utilities in one package | Design |
 
 The installable subsystem projects are
-[Wine](https://github.com/quartz-os-org/wine-subsystem),
-[Proton](https://github.com/quartz-os-org/proton-subsystem),
-[Waydroid](https://github.com/quartz-os-org/waydroid-subsystem), and
-[Bash](https://github.com/quartz-os-org/bash-subsystem). Each owns its
+[Wine](https://github.com/quartz-system/wine-subsystem),
+[Proton](https://github.com/quartz-system/proton-subsystem),
+[Waydroid](https://github.com/quartz-system/waydroid-subsystem), and
+[Bash](https://github.com/quartz-system/bash-subsystem). Each owns its
 quartz integration. The system manager installs subsystem releases and
 registers them for launch. Images may ship selected versions preinstalled.
 
@@ -43,11 +43,23 @@ Start with the build instructions in `quartz-system` and the Btrfs VM
 guide in `quartz-deploy`. Each component lives in its own repository.
 The reference system assembles pinned component revisions into an image.
 
-The GNOME preview includes offline app provisioning. Console and Files are
-available from vein. The [GCC preview](https://github.com/quartz-os-org/gcc)
-is available as an optional gem. Slate opens from a gem in the live GNOME
-session. The physical disk installer, remaining core GNOME app gems, and
-installable GNOME ISO are in development.
+## Upstream sources
+
+[quartz-os-upstream](https://github.com/quartz-os-upstream) hosts source
+mirrors including [GNOME Shell](https://github.com/quartz-os-upstream/gnome-shell),
+[Mutter](https://github.com/quartz-os-upstream/mutter),
+[TinyScheme](https://github.com/quartz-os-upstream/tinyscheme), and
+[GCC](https://github.com/quartz-os-upstream/gcc). The reference build
+pins upstream revisions and keeps its patch series in quartz-system.
+
+## Gem distribution
+
+[quartz-os-gems](https://github.com/quartz-os-gems) is the home for
+packaging recipes for official and community gems. [gem](https://github.com/quartz-os-org/gem)
+owns the bundle format and client. [Vein](https://github.com/quartz-os-org/vein)
+serves the [lode catalog](https://nightash.net/quartz/gems/index.json).
+The GNOME preview includes offline app provisioning. GCC is an optional
+gem, and Slate opens as a gem in the installer session.
 
 Keep `main` on the desktop forks in sync with upstream using GitHub's
 **Sync fork** action. Put quartz changes on separate branches and pin a
