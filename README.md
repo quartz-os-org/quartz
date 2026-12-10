@@ -1,5 +1,16 @@
 # quartz
 
+## GitHub organizations
+
+| Organization | What it hosts |
+| --- | --- |
+| [quartz-system](https://github.com/quartz-system) | OS source, system tools, gem tooling, and documentation |
+| [quartz-os-upstream](https://github.com/quartz-os-upstream) | Upstream source mirrors and forks |
+| [quartz-os-gems](https://github.com/quartz-os-gems) | Packaging recipes for official and community gems |
+
+Read the [developer documentation](https://docs.quartz-os.org/) or browse its
+[Markdown source](https://github.com/quartz-system/quartz-docs).
+
 The quartz operating system is built on Linux around a stable native userspace. Its
 compatibility goal is to keep applications built against published and
 tested interfaces running for ten years. The desktop, libc, init, and system
@@ -55,8 +66,8 @@ pins upstream revisions and keeps its patch series in quartz-system.
 ## Gem distribution
 
 [quartz-os-gems](https://github.com/quartz-os-gems) is the home for
-packaging recipes for official and community gems. [gem](https://github.com/quartz-os-org/gem)
-owns the bundle format and client. [Vein](https://github.com/quartz-os-org/vein)
+packaging recipes for official and community gems. [gem](https://github.com/quartz-system/gem)
+owns the bundle format and client. [vein](https://github.com/quartz-system/vein)
 serves the [lode catalog](https://nightash.net/quartz/gems/index.json).
 The GNOME preview includes offline app provisioning. GCC is an optional
 gem, and Slate opens as a gem in the installer session.
